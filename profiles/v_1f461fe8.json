@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.266025702.1795486009",
+      "value": "GA1.1.2056799625.1795903379",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830046008.997715,
+      "expires": 1830463378.783221,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795486008$o1$g1$t1795486034$j34$l0$h0",
+      "value": "GS2.1.s1795903378$o1$g0$t1795903378$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830046034.644297,
+      "expires": 1830463378.81179,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-VNT-GHOST\",\"size\":\"11\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
