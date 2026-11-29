@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1914956071.1795528935",
+      "value": "GA1.1.721396686.1795921313",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830088935.117753,
+      "expires": 1830481313.32652,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795528935$o1$g0$t1795528935$j60$l0$h0",
+      "value": "GS2.1.s1795921313$o1$g1$t1795921379$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830088935.159702,
+      "expires": 1830481379.528115,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-ARC-CARBON\",\"size\":\"7.5\",\"quantity\":1}]"
         }
       ]
     }
