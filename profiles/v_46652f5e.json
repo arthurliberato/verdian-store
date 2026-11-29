@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga",
-      "value": "GA1.1.1834046197.1795550541",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1795964600$o1$g0$t1795964600$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830110541.197455,
+      "expires": 1830524600.047449,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795550541$o1$g1$t1795550597$j4$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.52233286.1795964600",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830110597.08825,
+      "expires": 1830524600.047852,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-TOT-FOREST\",\"size\":\"One size\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
