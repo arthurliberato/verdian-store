@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.797239598.1795644113",
+      "value": "GA1.1.562792712.1796068917",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830204113.150617,
+      "expires": 1830628917.032967,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795644113$o1$g1$t1795644176$j60$l0$h0",
+      "value": "GS2.1.s1796068917$o1$g0$t1796068917$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830204176.834606,
+      "expires": 1830628917.070631,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-ECO-UNDYED\",\"size\":\"9\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
