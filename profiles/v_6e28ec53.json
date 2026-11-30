@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795600915$o1$g0$t1795600915$j60$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.1747656970.1796007724",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830160915.707729,
+      "expires": 1830567723.941361,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga",
-      "value": "GA1.1.1064035268.1795600916",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1796007723$o1$g1$t1796007759$j24$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830160915.707978,
+      "expires": 1830567759.097891,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-TRJ-FOREST-CREAM\",\"size\":\"XS\",\"quantity\":1}]"
         }
       ]
     }
