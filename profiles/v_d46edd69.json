@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.2145015175.1795575823",
+      "value": "GA1.1.1678446306.1796000632",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830135823.140037,
+      "expires": 1830560631.677165,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795575823$o1$g1$t1795575849$j34$l0$h0",
+      "value": "GS2.1.s1796000631$o1$g1$t1796000684$j7$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830135849.245736,
+      "expires": 1830560684.293392,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-CAP-FOREST\",\"size\":\"One size\",\"quantity\":2}]"
         }
       ]
     }
