@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1552608864.1795402911",
+      "value": "GA1.1.377515567.1796014917",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1829962911.202704,
+      "expires": 1830574917.238719,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795615381$o3$g1$t1795615416$j25$l0$h0",
+      "value": "GS2.1.s1796014917$o1$g1$t1796014961$j16$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830175416.613524,
+      "expires": 1830574961.054988,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-RSK-CARBON-VOLT\",\"size\":\"L\",\"quantity\":1}]"
         }
       ]
     }
