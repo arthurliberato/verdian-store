@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga",
-      "value": "GA1.1.1853216636.1795658587",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1796087006$o1$g0$t1796087006$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830218586.652718,
+      "expires": 1830647006.429197,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795658586$o1$g1$t1795658613$j33$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.1933228363.1796087006",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830218613.890363,
+      "expires": 1830647006.429582,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-BPK-CARBON\",\"size\":\"One size\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
