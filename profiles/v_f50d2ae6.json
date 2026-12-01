@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795705343$o1$g0$t1795705343$j60$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.1934083620.1796108510",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830265343.593559,
+      "expires": 1830668509.598822,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga",
-      "value": "GA1.1.1666131592.1795705344",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1796108509$o1$g1$t1796108643$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830265343.593872,
+      "expires": 1830668643.589684,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-MCP-OLIVE\",\"size\":\"S\",\"quantity\":1}]"
         }
       ]
     }
