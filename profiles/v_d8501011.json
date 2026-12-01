@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1911610893.1794934904",
+      "value": "GA1.1.1563250964.1796144524",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1829494903.786578,
+      "expires": 1830704523.659618,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795726915$o5$g1$t1795726937$j38$l0$h0",
+      "value": "GS2.1.s1796144523$o1$g1$t1796144569$j14$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830286937.153768,
+      "expires": 1830704569.337864,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-IMP-CHALK\",\"size\":\"6\",\"quantity\":1},{\"productId\":\"VRD-SGT-BONE\",\"size\":\"XS\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
