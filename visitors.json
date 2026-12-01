@@ -1,5 +1,38 @@
 [
  {
+  "visitor_id": "v_0d6c3432",
+  "archetype": "hype",
+  "device": "mobile",
+  "device_profile": "iPhone 12",
+  "first_seen": "2026-12-01T11:01:49.285Z",
+  "last_seen": "2026-12-01T11:02:12.690Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1990573527.1796122911"
+ },
+ {
+  "visitor_id": "v_cf7b51a7",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "iPhone 12",
+  "first_seen": "2026-12-01T11:01:49.285Z",
+  "last_seen": "2026-12-01T11:01:57.707Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "326063488.1796122910"
+ },
+ {
+  "visitor_id": "v_c846e756",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "Pixel 5",
+  "first_seen": "2026-11-28T01:01:43.250Z",
+  "last_seen": "2026-12-01T11:01:55.723Z",
+  "visits": 2,
+  "purchases": 0,
+  "client_id": "1631436388.1795827918"
+ },
+ {
   "visitor_id": "v_2332e5b1",
   "archetype": "window_shopper",
   "device": "desktop",
@@ -6259,17 +6292,6 @@
   "client_id": "211861319.1795827811"
  },
  {
-  "visitor_id": "v_c846e756",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-11-28T01:01:43.250Z",
-  "last_seen": "2026-11-28T01:05:21.521Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1631436388.1795827918"
- },
- {
   "visitor_id": "v_4fb0e7bc",
   "archetype": "window_shopper",
   "device": "desktop",
@@ -8776,27 +8798,5 @@
   "visits": 4,
   "purchases": 1,
   "client_id": "2103637821.1795276915"
- },
- {
-  "visitor_id": "v_43a8bd91",
-  "archetype": "hype",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-11-26T16:01:48.755Z",
-  "last_seen": "2026-11-26T16:02:49.260Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "139515556.1795708910"
- },
- {
-  "visitor_id": "v_5276374d",
-  "archetype": "bouncer",
-  "device": "tablet",
-  "device_profile": "iPad (gen 7)",
-  "first_seen": "2026-11-26T16:01:48.756Z",
-  "last_seen": "2026-11-26T16:02:41.997Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "282108982.1795708959"
  }
 ]
