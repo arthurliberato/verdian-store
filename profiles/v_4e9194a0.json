@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.718163774.1795701721",
+      "value": "GA1.1.1262061869.1796097753",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830261720.790688,
+      "expires": 1830657753.468212,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795701720$o1$g0$t1795701720$j60$l0$h0",
+      "value": "GS2.1.s1796097753$o1$g1$t1796097774$j39$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830261720.829472,
+      "expires": 1830657774.365165,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-ARC-CHALK\",\"size\":\"8.5\",\"quantity\":1}]"
         }
       ]
     }
