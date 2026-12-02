@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.504288569.1795816899",
+      "value": "GA1.1.1503295477.1796241787",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830376899.129322,
+      "expires": 1830801787.341874,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795816899$o1$g1$t1795816934$j25$l0$h0",
+      "value": "GS2.1.s1796241787$o1$g1$t1796241877$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830376934.349378,
+      "expires": 1830801877.170129,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-FNJ-BONE-RUST\",\"size\":\"S\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
