@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.243801886.1795837972",
+      "value": "GA1.1.221760514.1796266969",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830397972.32527,
+      "expires": 1830826968.922226,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795837972$o1$g1$t1795838004$j28$l0$h0",
+      "value": "GS2.1.s1796266968$o1$g1$t1796266990$j38$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830398004.012754,
+      "expires": 1830826990.666636,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-FSC-TRIPLE-CARBON\",\"size\":\"8\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
