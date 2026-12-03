@@ -1,5 +1,38 @@
 [
  {
+  "visitor_id": "v_deb11595",
+  "archetype": "window_shopper",
+  "device": "mobile",
+  "device_profile": "Pixel 5",
+  "first_seen": "2026-11-30T13:02:10.243Z",
+  "last_seen": "2026-12-03T12:02:57.364Z",
+  "visits": 2,
+  "purchases": 0,
+  "client_id": "222308856.1796043750"
+ },
+ {
+  "visitor_id": "v_e0b2ffe3",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "Galaxy S9+",
+  "first_seen": "2026-12-03T12:02:04.136Z",
+  "last_seen": "2026-12-03T12:02:12.193Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1268138580.1796299327"
+ },
+ {
+  "visitor_id": "v_aa95e411",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "Pixel 5",
+  "first_seen": "2026-12-03T12:02:04.137Z",
+  "last_seen": "2026-12-03T12:02:10.364Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "107154481.1796299327"
+ },
+ {
   "visitor_id": "v_eb9c9f37",
   "archetype": "hype",
   "device": "mobile",
@@ -5423,17 +5456,6 @@
   "client_id": "542087796.1795982533"
  },
  {
-  "visitor_id": "v_deb11595",
-  "archetype": "window_shopper",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-11-30T13:02:10.243Z",
-  "last_seen": "2026-11-30T13:03:19.394Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "222308856.1796043750"
- },
- {
   "visitor_id": "v_a4698e63",
   "archetype": "window_shopper",
   "device": "mobile",
@@ -8776,27 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "218584180.1795870631"
- },
- {
-  "visitor_id": "v_af52b0d3",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Galaxy S9+",
-  "first_seen": "2026-11-28T12:55:53.523Z",
-  "last_seen": "2026-11-28T12:57:46.425Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1803954653.1795870659"
- },
- {
-  "visitor_id": "v_a163bb63",
-  "archetype": "window_shopper",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-11-28T12:55:53.523Z",
-  "last_seen": "2026-11-28T12:57:38.726Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1168671214.1795870617"
  }
 ]
