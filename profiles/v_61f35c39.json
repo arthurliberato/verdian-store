@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1141600661.1795824175",
+      "value": "GA1.1.29449384.1796256163",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830384174.877081,
+      "expires": 1830816162.636537,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795824174$o1$g1$t1795824183$j51$l0$h0",
+      "value": "GS2.1.s1796256162$o1$g1$t1796256197$j25$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830384183.368548,
+      "expires": 1830816197.436147,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-FSC-FOREST-BONE\",\"size\":\"10.5\",\"quantity\":1}]"
         }
       ]
     }

@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1506535937.1795824125",
+      "value": "GA1.1.698962732.1796256124",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830384124.759224,
+      "expires": 1830816123.938768,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795824124$o1$g1$t1795824158$j26$l0$h0",
+      "value": "GS2.1.s1796256123$o1$g1$t1796256145$j38$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830384158.588703,
+      "expires": 1830816145.608465,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-CLM-OAT\",\"size\":\"9.5\",\"quantity\":1}]"
         }
       ]
     }
