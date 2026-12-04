@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.678249892.1795968134",
+      "value": "GA1.1.1076653451.1796410846",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830528134.281477,
+      "expires": 1830970846.18609,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1795968134$o1$g0$t1795968134$j60$l0$h0",
+      "value": "GS2.1.s1796410846$o1$g1$t1796410971$j9$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830528134.310876,
+      "expires": 1830970971.654457,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-ARC-BONE-RUST\",\"size\":\"7.5\",\"quantity\":1}]"
         }
       ]
     }
