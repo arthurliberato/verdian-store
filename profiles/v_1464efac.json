@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.165037194.1795658613",
+      "value": "GA1.1.87793281.1796439767",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830218613.060309,
+      "expires": 1830999767.427627,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796003790$o2$g1$t1796003815$j35$l0$h0",
+      "value": "GS2.1.s1796439767$o1$g1$t1796439870$j18$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830563815.401895,
+      "expires": 1830999870.937589,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-HZM-FOREST\",\"size\":\"S\",\"quantity\":1}]"
         }
       ]
     }
