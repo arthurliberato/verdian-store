@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.2146116354.1796058120",
+      "value": "GA1.1.1525566081.1796497281",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830618120.476876,
+      "expires": 1831057280.51858,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796058120$o1$g1$t1796058198$j48$l0$h0",
+      "value": "GS2.1.s1796497280$o1$g0$t1796497280$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830618198.434924,
+      "expires": 1831057280.548414,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-AMU-RUST\",\"size\":\"13\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
