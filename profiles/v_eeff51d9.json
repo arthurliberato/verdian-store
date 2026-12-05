@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.48671484.1795690908",
+      "value": "GA1.1.1233262448.1796446926",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830250908.001626,
+      "expires": 1831006926.486763,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796007688$o4$g1$t1796007729$j19$l0$h0",
+      "value": "GS2.1.s1796446926$o1$g0$t1796446926$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830567729.83078,
+      "expires": 1831006926.515477,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-ARC-CARBON\",\"size\":\"9.5\",\"quantity\":2},{\"productId\":\"VRD-PLT-WHITE-FOREST\",\"size\":\"7.5\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
