@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga",
-      "value": "GA1.1.262027281.1795399306",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1796562174$o1$g0$t1796562174$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1829959305.638084,
+      "expires": 1831122174.683597,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796094285$o3$g1$t1796094328$j17$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.1477453790.1796562175",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830654328.984783,
+      "expires": 1831122174.683968,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-AMU-FOG\",\"size\":\"10\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
