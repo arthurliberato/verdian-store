@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1747656970.1796007724",
+      "value": "GA1.1.2117602828.1796580226",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830567723.941361,
+      "expires": 1831140225.559229,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796130109$o2$g1$t1796130132$j37$l0$h0",
+      "value": "GS2.1.s1796580225$o1$g1$t1796580264$j21$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830690132.503759,
+      "expires": 1831140264.312839,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-TRJ-FOREST-CREAM\",\"size\":\"XS\",\"quantity\":1},{\"productId\":\"VRD-ECO-UNDYED\",\"size\":\"13\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
