@@ -1,5 +1,38 @@
 [
  {
+  "visitor_id": "v_b98adee4",
+  "archetype": "runner",
+  "device": "mobile",
+  "device_profile": "iPhone 12",
+  "first_seen": "2026-12-01T03:01:56.900Z",
+  "last_seen": "2026-12-06T12:02:52.263Z",
+  "visits": 3,
+  "purchases": 0,
+  "client_id": "1322472705.1796094169"
+ },
+ {
+  "visitor_id": "v_77709c93",
+  "archetype": "bouncer",
+  "device": "desktop",
+  "device_profile": "Desktop Safari",
+  "first_seen": "2026-12-06T12:01:53.762Z",
+  "last_seen": "2026-12-06T12:02:03.768Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "950738499.1796558517"
+ },
+ {
+  "visitor_id": "v_4fd553aa",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "iPhone 13",
+  "first_seen": "2026-12-06T12:01:53.762Z",
+  "last_seen": "2026-12-06T12:02:01.169Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1338011194.1796558517"
+ },
+ {
   "visitor_id": "v_b6ef0b6e",
   "archetype": "heritage",
   "device": "desktop",
@@ -20,17 +53,6 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "1116126534.1796554906"
- },
- {
-  "visitor_id": "v_b98adee4",
-  "archetype": "runner",
-  "device": "mobile",
-  "device_profile": "iPhone 12",
-  "first_seen": "2026-12-01T03:01:56.900Z",
-  "last_seen": "2026-12-06T10:17:52.954Z",
-  "visits": 2,
-  "purchases": 0,
-  "client_id": "1322472705.1796094169"
  },
  {
   "visitor_id": "v_0f4489c6",
@@ -8776,27 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "731974973.1796094269"
- },
- {
-  "visitor_id": "v_49793f5b",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Galaxy S9+",
-  "first_seen": "2026-12-01T03:01:56.900Z",
-  "last_seen": "2026-12-01T03:04:13.755Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "518505017.1796094249"
- },
- {
-  "visitor_id": "v_5333e8bd",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-12-01T03:01:56.900Z",
-  "last_seen": "2026-12-01T03:03:38.803Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "385636674.1796094213"
  }
 ]
