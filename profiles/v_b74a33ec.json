@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.866423410.1796141017",
+      "value": "GA1.1.810640943.1796587296",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830701017.454806,
+      "expires": 1831147296.280279,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796141017$o1$g0$t1796141017$j60$l0$h0",
+      "value": "GS2.1.s1796587296$o1$g1$t1796587332$j24$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830701017.484319,
+      "expires": 1831147332.165028,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-PUL-GLACIER\",\"size\":\"8.5\",\"quantity\":1}]"
         }
       ]
     }
