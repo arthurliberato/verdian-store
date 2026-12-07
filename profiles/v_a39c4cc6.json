@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1577379672.1796184471",
+      "value": "GA1.1.423256519.1796659315",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830744470.852773,
+      "expires": 1831219314.927234,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796184470$o1$g0$t1796184470$j60$l0$h0",
+      "value": "GS2.1.s1796659314$o1$g1$t1796659347$j27$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830744470.880933,
+      "expires": 1831219347.927044,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-TSH-SLATE\",\"size\":\"M\",\"quantity\":1}]"
         }
       ]
     }
