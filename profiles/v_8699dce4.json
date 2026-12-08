@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1768403745.1796302892",
+      "value": "GA1.1.1051074053.1796749687",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830862892.164281,
+      "expires": 1831309687.377714,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796302892$o1$g1$t1796302936$j16$l0$h0",
+      "value": "GS2.1.s1796749687$o1$g1$t1796749738$j9$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830862936.098633,
+      "expires": 1831309738.423613,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-PUL-FOREST-MINT\",\"size\":\"10\",\"quantity\":1}]"
         }
       ]
     }
