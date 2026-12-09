@@ -1,5 +1,38 @@
 [
  {
+  "visitor_id": "v_bb10a919",
+  "archetype": "hype",
+  "device": "mobile",
+  "device_profile": "Galaxy S9+",
+  "first_seen": "2026-12-05T23:01:36.112Z",
+  "last_seen": "2026-12-09T12:03:05.734Z",
+  "visits": 3,
+  "purchases": 1,
+  "client_id": "1794725474.1796511706"
+ },
+ {
+  "visitor_id": "v_e7256714",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "Pixel 5",
+  "first_seen": "2026-12-09T12:01:53.262Z",
+  "last_seen": "2026-12-09T12:02:04.459Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1132279499.1796817717"
+ },
+ {
+  "visitor_id": "v_851cb053",
+  "archetype": "bouncer",
+  "device": "desktop",
+  "device_profile": "Desktop Chrome",
+  "first_seen": "2026-12-09T12:01:53.263Z",
+  "last_seen": "2026-12-09T12:02:01.909Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "456789084.1796817716"
+ },
+ {
   "visitor_id": "v_304102e6",
   "archetype": "bouncer",
   "device": "mobile",
@@ -1021,17 +1054,6 @@
   "visits": 7,
   "purchases": 4,
   "client_id": "984134574.1795673315"
- },
- {
-  "visitor_id": "v_bb10a919",
-  "archetype": "hype",
-  "device": "mobile",
-  "device_profile": "Galaxy S9+",
-  "first_seen": "2026-12-05T23:01:36.112Z",
-  "last_seen": "2026-12-08T22:03:09.339Z",
-  "visits": 2,
-  "purchases": 0,
-  "client_id": "1794725474.1796511706"
  },
  {
   "visitor_id": "v_a36f1b9b",
@@ -8776,27 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "1835084398.1796360530"
- },
- {
-  "visitor_id": "v_0e66e163",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "iPhone 12",
-  "first_seen": "2026-12-04T04:02:00.251Z",
-  "last_seen": "2026-12-04T04:04:46.095Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "961622233.1796357080"
- },
- {
-  "visitor_id": "v_1cc7f631",
-  "archetype": "window_shopper",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-12-04T04:02:00.250Z",
-  "last_seen": "2026-12-04T04:04:39.461Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1871705195.1796357003"
  }
 ]
