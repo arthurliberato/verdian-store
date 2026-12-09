@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1335846449.1796259743",
+      "value": "GA1.1.1134417817.1796778225",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830819742.903085,
+      "expires": 1831338224.600614,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796335308$o2$g1$t1796335342$j26$l0$h0",
+      "value": "GS2.1.s1796778224$o1$g1$t1796778290$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830895342.918454,
+      "expires": 1831338290.60204,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-BRU-OBSIDIAN\",\"size\":\"7\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
