@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1498960889.1796230995",
+      "value": "GA1.1.1706112728.1796792512",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830790994.88024,
+      "expires": 1831352511.783063,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796350402$o3$g1$t1796350524$j12$l0$h0",
+      "value": "GS2.1.s1796792511$o1$g0$t1796792511$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830910524.156004,
+      "expires": 1831352511.829916,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-CSJ-MOSS\",\"size\":\"XL\",\"quantity\":1},{\"productId\":\"VRD-RCP-CARBON\",\"size\":\"One size\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
