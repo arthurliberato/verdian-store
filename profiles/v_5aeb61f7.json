@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1314592072.1796087013",
+      "value": "GA1.1.1892093097.1796781726",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830647012.870766,
+      "expires": 1831341726.439925,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796342540$o2$g1$t1796342609$j54$l0$h0",
+      "value": "GS2.1.s1796781726$o1$g1$t1796781755$j31$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830902609.437407,
+      "expires": 1831341755.933073,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-FNJ-CARBON\",\"size\":\"XXL\",\"quantity\":1}]"
         }
       ]
     }
