@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.2130330528.1795993313",
+      "value": "GA1.1.1750553723.1796868145",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830553313.423679,
+      "expires": 1831428145.452618,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796425314$o2$g1$t1796425396$j41$l0$h0",
+      "value": "GS2.1.s1796868145$o1$g1$t1796868163$j42$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830985396.972172,
+      "expires": 1831428163.127812,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,11 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
-        },
-        {
-          "name": "verdian_sent_purchases",
-          "value": "[\"VRD-MX9LARIR-0D80\"]"
+          "value": "[{\"productId\":\"VRD-ERT-UNDYED\",\"size\":\"M\",\"quantity\":1}]"
         }
       ]
     }
