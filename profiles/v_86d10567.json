@@ -12,10 +12,10 @@
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796508147$o3$g1$t1796508285$j60$l0$h0",
+      "value": "GS2.1.s1796875366$o4$g1$t1796875495$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831068285.29084,
+      "expires": 1831435495.705285,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,11 +27,11 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-ARC-CHALK\",\"size\":\"13\",\"quantity\":1}]"
+          "value": "[]"
         },
         {
           "name": "verdian_sent_purchases",
-          "value": "[\"VRD-MXALSTS1-SMM3\"]"
+          "value": "[\"VRD-MXALSTS1-SMM3\",\"VRD-MXH19XX9-EAM0\"]"
         }
       ]
     }

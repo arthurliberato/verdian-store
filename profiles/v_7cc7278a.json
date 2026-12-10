@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1847082100.1796435206",
+      "value": "GA1.1.629242750.1796875314",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830995205.736384,
+      "expires": 1831435314.449307,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796435205$o1$g0$t1796435205$j60$l0$h0",
+      "value": "GS2.1.s1796875314$o1$g1$t1796875406$j36$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830995205.765486,
+      "expires": 1831435406.767538,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-TSH-CARBON\",\"size\":\"XS\",\"quantity\":1}]"
         }
       ]
     }

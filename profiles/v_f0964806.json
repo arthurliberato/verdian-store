@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1042894828.1795114902",
+      "value": "GA1.1.396434045.1796875467",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1829674902.173,
+      "expires": 1831435467.375705,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796432520$o6$g1$t1796432563$j17$l0$h0",
+      "value": "GS2.1.s1796875467$o1$g0$t1796875467$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830992563.390413,
+      "expires": 1831435467.413832,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,11 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-RAZ-TOBACCO\",\"size\":\"13\",\"quantity\":1},{\"productId\":\"VRD-PLT-WHITE-SILVER\",\"size\":\"8.5\",\"quantity\":2}]"
-        },
-        {
-          "name": "verdian_sent_purchases",
-          "value": "[\"VRD-MWW4WD7K-VP5I\"]"
+          "value": "[]"
         }
       ]
     }
