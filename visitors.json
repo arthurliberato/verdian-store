@@ -1,5 +1,82 @@
 [
  {
+  "visitor_id": "v_2c6e3f41",
+  "archetype": "heritage",
+  "device": "tablet",
+  "device_profile": "iPad (gen 7)",
+  "first_seen": "2026-11-19T13:01:26.250Z",
+  "last_seen": "2026-12-10T19:04:23.040Z",
+  "visits": 10,
+  "purchases": 7,
+  "client_id": "385883779.1795093290"
+ },
+ {
+  "visitor_id": "v_6c8cf021",
+  "archetype": "hype",
+  "device": "mobile",
+  "device_profile": "iPhone 12",
+  "first_seen": "2026-12-10T19:01:56.847Z",
+  "last_seen": "2026-12-10T19:03:04.443Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1264875848.1796929335"
+ },
+ {
+  "visitor_id": "v_72d26924",
+  "archetype": "hype",
+  "device": "tablet",
+  "device_profile": "Galaxy Tab S4",
+  "first_seen": "2026-12-10T19:01:56.847Z",
+  "last_seen": "2026-12-10T19:02:53.927Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1961914276.1796929330"
+ },
+ {
+  "visitor_id": "v_bed8d826",
+  "archetype": "bouncer",
+  "device": "desktop",
+  "device_profile": "Desktop Edge",
+  "first_seen": "2026-12-08T09:01:49.352Z",
+  "last_seen": "2026-12-10T19:02:14.518Z",
+  "visits": 2,
+  "purchases": 0,
+  "client_id": "589660726.1796720513"
+ },
+ {
+  "visitor_id": "v_ab05f0da",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "iPhone 12",
+  "first_seen": "2026-12-10T19:01:56.847Z",
+  "last_seen": "2026-12-10T19:02:09.198Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1603034253.1796929327"
+ },
+ {
+  "visitor_id": "v_cfeaa421",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "iPhone 12",
+  "first_seen": "2026-12-10T19:01:56.846Z",
+  "last_seen": "2026-12-10T19:02:07.463Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1845677095.1796929320"
+ },
+ {
+  "visitor_id": "v_30adec8c",
+  "archetype": "bouncer",
+  "device": "tablet",
+  "device_profile": "iPad (gen 7)",
+  "first_seen": "2026-12-10T19:01:56.846Z",
+  "last_seen": "2026-12-10T19:02:06.718Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "549900758.1796929320"
+ },
+ {
   "visitor_id": "v_3450621a",
   "archetype": "bouncer",
   "device": "mobile",
@@ -1527,17 +1604,6 @@
   "visits": 6,
   "purchases": 3,
   "client_id": "1821680359.1796313750"
- },
- {
-  "visitor_id": "v_2c6e3f41",
-  "archetype": "heritage",
-  "device": "tablet",
-  "device_profile": "iPad (gen 7)",
-  "first_seen": "2026-11-19T13:01:26.250Z",
-  "last_seen": "2026-12-09T22:04:35.345Z",
-  "visits": 9,
-  "purchases": 6,
-  "client_id": "385883779.1795093290"
  },
  {
   "visitor_id": "v_03f0f0e4",
@@ -4035,17 +4101,6 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "774188827.1796724097"
- },
- {
-  "visitor_id": "v_bed8d826",
-  "archetype": "bouncer",
-  "device": "desktop",
-  "device_profile": "Desktop Edge",
-  "first_seen": "2026-12-08T09:01:49.352Z",
-  "last_seen": "2026-12-08T09:01:57.596Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "589660726.1796720513"
  },
  {
   "visitor_id": "v_1755e054",
@@ -8743,60 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "614422036.1796482926"
- },
- {
-  "visitor_id": "v_60d943ce",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Galaxy S9+",
-  "first_seen": "2026-12-05T15:01:57.167Z",
-  "last_seen": "2026-12-05T15:02:09.435Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "461879404.1796482925"
- },
- {
-  "visitor_id": "v_f47912c0",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "iPhone 13",
-  "first_seen": "2026-12-05T15:01:57.166Z",
-  "last_seen": "2026-12-05T15:02:05.442Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1953142227.1796482919"
- },
- {
-  "visitor_id": "v_2ef11eb5",
-  "archetype": "bouncer",
-  "device": "desktop",
-  "device_profile": "Desktop Edge",
-  "first_seen": "2026-12-05T15:01:57.166Z",
-  "last_seen": "2026-12-05T15:02:05.003Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "2111232152.1796482919"
- },
- {
-  "visitor_id": "v_47536005",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "iPhone 12",
-  "first_seen": "2026-12-05T15:01:57.166Z",
-  "last_seen": "2026-12-05T15:02:03.351Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1779997984.1796482919"
- },
- {
-  "visitor_id": "v_121b9d77",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-12-05T14:01:35.944Z",
-  "last_seen": "2026-12-05T14:03:36.261Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1485930173.1796479409"
  }
 ]
