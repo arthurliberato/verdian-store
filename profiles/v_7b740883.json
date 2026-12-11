@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1322472705.1796094169",
+      "value": "GA1.1.2056604408.1797019318",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830654169.354931,
+      "expires": 1831579317.731882,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796558516$o3$g1$t1796558568$j8$l0$h0",
+      "value": "GS2.1.s1797019317$o1$g1$t1797019371$j6$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831118568.326697,
+      "expires": 1831579371.800995,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-VNT-SIGNAL\",\"size\":\"13\",\"quantity\":2},{\"productId\":\"VRD-CIM-CLAY\",\"size\":\"9\",\"quantity\":2}]"
+          "value": "[]"
         }
       ]
     }
