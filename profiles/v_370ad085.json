@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.399660588.1796526093",
+      "value": "GA1.1.1602150304.1797008513",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831086093.502756,
+      "expires": 1831568512.714128,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796526093$o1$g1$t1796526149$j4$l0$h0",
+      "value": "GS2.1.s1797008512$o1$g1$t1797008583$j51$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831086149.882354,
+      "expires": 1831568583.419152,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-TEE-FOREST\",\"size\":\"XXL\",\"quantity\":1}]"
         }
       ]
     }
