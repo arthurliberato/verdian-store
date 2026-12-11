@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1835102454.1795734119",
+      "value": "GA1.1.1291940727.1797015745",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830294119.042844,
+      "expires": 1831575744.979794,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796536908$o4$g1$t1796536924$j44$l0$h0",
+      "value": "GS2.1.s1797015744$o1$g0$t1797015745$j59$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831096924.675795,
+      "expires": 1831575745.021965,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-BRU-MIST\",\"size\":\"11\",\"quantity\":1},{\"productId\":\"VRD-ECO-CLAY\",\"size\":\"8\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
