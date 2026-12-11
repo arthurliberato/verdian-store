@@ -1,5 +1,49 @@
 [
  {
+  "visitor_id": "v_214b8cc9",
+  "archetype": "runner",
+  "device": "mobile",
+  "device_profile": "iPhone 13",
+  "first_seen": "2026-12-11T05:01:24.245Z",
+  "last_seen": "2026-12-11T05:02:35.208Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "59790665.1796965290"
+ },
+ {
+  "visitor_id": "v_3c8d5af2",
+  "archetype": "bouncer",
+  "device": "tablet",
+  "device_profile": "iPad (gen 7)",
+  "first_seen": "2026-12-11T05:01:24.245Z",
+  "last_seen": "2026-12-11T05:01:31.723Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "2100602740.1796965286"
+ },
+ {
+  "visitor_id": "v_533deac6",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "iPhone 13",
+  "first_seen": "2026-12-11T05:01:24.245Z",
+  "last_seen": "2026-12-11T05:01:30.985Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1800471641.1796965287"
+ },
+ {
+  "visitor_id": "v_f37b7a99",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "iPhone 12",
+  "first_seen": "2026-12-11T05:01:24.245Z",
+  "last_seen": "2026-12-11T05:01:29.487Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "359311046.1796965286"
+ },
+ {
   "visitor_id": "v_56790699",
   "archetype": "hype",
   "device": "desktop",
@@ -8754,49 +8798,5 @@
   "visits": 2,
   "purchases": 1,
   "client_id": "875757082.1796432624"
- },
- {
-  "visitor_id": "v_487f7fdc",
-  "archetype": "hype",
-  "device": "mobile",
-  "device_profile": "iPhone 12",
-  "first_seen": "2026-12-02T22:01:37.537Z",
-  "last_seen": "2026-12-06T01:02:34.406Z",
-  "visits": 2,
-  "purchases": 0,
-  "client_id": "1468467178.1796248942"
- },
- {
-  "visitor_id": "v_dc17bda5",
-  "archetype": "window_shopper",
-  "device": "mobile",
-  "device_profile": "Galaxy S9+",
-  "first_seen": "2026-11-26T23:01:56.041Z",
-  "last_seen": "2026-12-06T01:02:10.720Z",
-  "visits": 4,
-  "purchases": 0,
-  "client_id": "1705216898.1795734119"
- },
- {
-  "visitor_id": "v_ffdb651a",
-  "archetype": "bouncer",
-  "device": "desktop",
-  "device_profile": "Desktop Safari",
-  "first_seen": "2026-12-06T01:01:16.948Z",
-  "last_seen": "2026-12-06T01:01:24.910Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "724781331.1796518878"
- },
- {
-  "visitor_id": "v_8666f09d",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "iPhone 13",
-  "first_seen": "2026-12-06T01:01:16.948Z",
-  "last_seen": "2026-12-06T01:01:23.902Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1848070757.1796518879"
  }
 ]
