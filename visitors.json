@@ -1,5 +1,38 @@
 [
  {
+  "visitor_id": "v_2193f63e",
+  "archetype": "window_shopper",
+  "device": "desktop",
+  "device_profile": "Desktop Edge",
+  "first_seen": "2026-12-08T19:01:51.024Z",
+  "last_seen": "2026-12-12T03:19:48.316Z",
+  "visits": 3,
+  "purchases": 0,
+  "client_id": "947737382.1796756519"
+ },
+ {
+  "visitor_id": "v_6bdc0acf",
+  "archetype": "window_shopper",
+  "device": "desktop",
+  "device_profile": "Desktop Safari",
+  "first_seen": "2026-12-12T03:18:52.559Z",
+  "last_seen": "2026-12-12T03:19:44.675Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "490323158.1797045534"
+ },
+ {
+  "visitor_id": "v_9fb1a6a8",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "Pixel 5",
+  "first_seen": "2026-12-09T23:01:47.609Z",
+  "last_seen": "2026-12-12T03:18:57.604Z",
+  "visits": 2,
+  "purchases": 0,
+  "client_id": "1874732596.1796857313"
+ },
+ {
   "visitor_id": "v_5a172d85",
   "archetype": "heritage",
   "device": "desktop",
@@ -4125,17 +4158,6 @@
   "client_id": "563045768.1796857313"
  },
  {
-  "visitor_id": "v_9fb1a6a8",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-12-09T23:01:47.609Z",
-  "last_seen": "2026-12-09T23:02:00.632Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1874732596.1796857313"
- },
- {
   "visitor_id": "v_3b58729c",
   "archetype": "bouncer",
   "device": "desktop",
@@ -5333,17 +5355,6 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "1874997231.1796781760"
- },
- {
-  "visitor_id": "v_2193f63e",
-  "archetype": "window_shopper",
-  "device": "desktop",
-  "device_profile": "Desktop Edge",
-  "first_seen": "2026-12-08T19:01:51.024Z",
-  "last_seen": "2026-12-09T02:03:06.154Z",
-  "visits": 2,
-  "purchases": 0,
-  "client_id": "947737382.1796756519"
  },
  {
   "visitor_id": "v_5aeb61f7",
@@ -8787,16 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "620079896.1796598108"
- },
- {
-  "visitor_id": "v_f070db3c",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "iPhone 13",
-  "first_seen": "2026-12-06T23:01:46.264Z",
-  "last_seen": "2026-12-06T23:01:55.404Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "903831426.1796598108"
  }
 ]
