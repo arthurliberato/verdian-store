@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.580903571.1796580083",
+      "value": "GA1.1.1841046758.1797033769",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831140083.215927,
+      "expires": 1831593769.174328,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796580083$o1$g1$t1796580115$j28$l0$h0",
+      "value": "GS2.1.s1797033769$o1$g1$t1797033780$j49$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831140115.870666,
+      "expires": 1831593780.914116,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-HOD-CARBON\",\"size\":\"S\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
