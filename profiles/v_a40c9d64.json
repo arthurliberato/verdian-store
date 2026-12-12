@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.271273370.1796259786",
+      "value": "GA1.1.1647797119.1797040926",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830819785.701537,
+      "expires": 1831600926.204087,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796587296$o2$g1$t1796587354$j2$l0$h0",
+      "value": "GS2.1.s1797040926$o1$g1$t1797041003$j46$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831147354.666182,
+      "expires": 1831601003.997022,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-PUL-CARBON-VOLT\",\"size\":\"13\",\"quantity\":2}]"
+          "value": "[]"
         }
       ]
     }
