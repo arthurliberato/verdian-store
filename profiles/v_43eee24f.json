@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1061203643.1796583716",
+      "value": "GA1.1.305672983.1797037306",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831143715.655028,
+      "expires": 1831597306.251618,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796583715$o1$g1$t1796583764$j11$l0$h0",
+      "value": "GS2.1.s1797037306$o1$g1$t1797037343$j23$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831143764.516518,
+      "expires": 1831597343.405946,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-RAZ-WHEAT\",\"size\":\"8\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
