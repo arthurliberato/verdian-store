@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.429766710.1796648525",
+      "value": "GA1.1.1918970198.1797112899",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831208525.195851,
+      "expires": 1831672899.501213,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796648525$o1$g0$t1796648525$j60$l0$h0",
+      "value": "GS2.1.s1797112899$o1$g1$t1797112978$j42$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831208525.231248,
+      "expires": 1831672978.787346,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-PKT-SLATE\",\"size\":\"XS\",\"quantity\":1}]"
         }
       ]
     }
