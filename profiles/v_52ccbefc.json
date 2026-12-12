@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1367820356.1796590912",
+      "value": "GA1.1.880960144.1797044557",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831150911.548507,
+      "expires": 1831604556.926158,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796590911$o1$g1$t1796590934$j37$l0$h0",
+      "value": "GS2.1.s1797044556$o1$g1$t1797044590$j26$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831150934.31547,
+      "expires": 1831604590.667654,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-SND-CREAM-NAVY\",\"size\":\"10.5\",\"quantity\":1}]"
         }
       ]
     }
