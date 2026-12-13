@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1460310230.1796511699",
+      "value": "GA1.1.197687870.1797202907",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831071698.702786,
+      "expires": 1831762907.018328,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796742101$o2$g1$t1796742167$j60$l0$h0",
+      "value": "GS2.1.s1797202907$o1$g0$t1797202907$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831302167.498227,
+      "expires": 1831762907.05222,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-VNT-SIGNAL\",\"size\":\"8\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
