@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga",
-      "value": "GA1.1.398703612.1796691714",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1797170513$o1$g0$t1797170513$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831251714.376983,
+      "expires": 1831730513.938582,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796691714$o1$g1$t1796691748$j26$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.17260816.1797170514",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831251748.651743,
+      "expires": 1831730513.9391,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-ERT-CLAY\",\"size\":\"XL\",\"quantity\":2}]"
+          "value": "[]"
         }
       ]
     }
