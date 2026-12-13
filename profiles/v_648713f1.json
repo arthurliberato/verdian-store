@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796706101$o1$g0$t1796706101$j60$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.1106489100.1797188558",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831266101.750616,
+      "expires": 1831748557.509201,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga",
-      "value": "GA1.1.404658725.1796706102",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1797188557$o1$g1$t1797188592$j25$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831266101.750926,
+      "expires": 1831748592.182515,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-CAP-BONE\",\"size\":\"One size\",\"quantity\":1}]"
         }
       ]
     }
