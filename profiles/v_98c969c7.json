@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga",
-      "value": "GA1.1.2027843719.1795993314",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1797156100$o1$g0$t1797156100$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830553314.117823,
+      "expires": 1831716100.512636,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796684521$o3$g1$t1796684553$j28$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.935716330.1797156101",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831244553.293114,
+      "expires": 1831716100.513012,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-BRU-MIST\",\"size\":\"11\",\"quantity\":2}]"
+          "value": "[]"
         }
       ]
     }
