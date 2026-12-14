@@ -1,5 +1,38 @@
 [
  {
+  "visitor_id": "v_a30d9638",
+  "archetype": "window_shopper",
+  "device": "mobile",
+  "device_profile": "iPhone 13",
+  "first_seen": "2026-12-14T12:02:04.611Z",
+  "last_seen": "2026-12-14T12:03:20.346Z",
+  "visits": 1,
+  "purchases": 1,
+  "client_id": "2083413975.1797249728"
+ },
+ {
+  "visitor_id": "v_540b3edc",
+  "archetype": "window_shopper",
+  "device": "mobile",
+  "device_profile": "iPhone 12",
+  "first_seen": "2026-12-09T20:01:45.611Z",
+  "last_seen": "2026-12-14T12:02:42.394Z",
+  "visits": 2,
+  "purchases": 0,
+  "client_id": "1623363138.1796846511"
+ },
+ {
+  "visitor_id": "v_739a5d2e",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "iPhone 13",
+  "first_seen": "2026-12-14T12:02:04.611Z",
+  "last_seen": "2026-12-14T12:02:11.625Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "941862386.1797249728"
+ },
+ {
   "visitor_id": "v_ba8a5563",
   "archetype": "window_shopper",
   "device": "mobile",
@@ -7755,17 +7788,6 @@
   "client_id": "763472848.1796846546"
  },
  {
-  "visitor_id": "v_540b3edc",
-  "archetype": "window_shopper",
-  "device": "mobile",
-  "device_profile": "iPhone 12",
-  "first_seen": "2026-12-09T20:01:45.611Z",
-  "last_seen": "2026-12-09T20:02:25.458Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1623363138.1796846511"
- },
- {
   "visitor_id": "v_94ca8747",
   "archetype": "bouncer",
   "device": "mobile",
@@ -8776,27 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "1894503027.1796778167"
- },
- {
-  "visitor_id": "v_069dca0a",
-  "archetype": "hype",
-  "device": "mobile",
-  "device_profile": "iPhone 12",
-  "first_seen": "2026-12-09T01:01:42.093Z",
-  "last_seen": "2026-12-09T01:02:45.824Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1444113649.1796778146"
- },
- {
-  "visitor_id": "v_2b4b2fdf",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "iPhone 12",
-  "first_seen": "2026-12-09T01:01:42.093Z",
-  "last_seen": "2026-12-09T01:02:24.967Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1994060794.1796778140"
  }
 ]
