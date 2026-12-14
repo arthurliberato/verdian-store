@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.874974010.1795968148",
+      "value": "GA1.1.652668787.1797264563",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1830528148.096568,
+      "expires": 1831824563.034082,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796781836$o5$g1$t1796781868$j28$l0$h0",
+      "value": "GS2.1.s1797264563$o1$g1$t1797264581$j42$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831341868.82846,
+      "expires": 1831824581.644496,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,11 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-RSK-CARBON-VOLT\",\"size\":\"S\",\"quantity\":1}]"
-        },
-        {
-          "name": "verdian_sent_purchases",
-          "value": "[\"VRD-MX3KTSV0-D3UX\",\"VRD-MXBDKJJZ-7RDN\"]"
+          "value": "[{\"productId\":\"VRD-AMU-RUST\",\"size\":\"11\",\"quantity\":1}]"
         }
       ]
     }
