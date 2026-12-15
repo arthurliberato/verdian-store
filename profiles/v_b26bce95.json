@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1800009293.1796742119",
+      "value": "GA1.1.1000217549.1797300193",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831302118.802391,
+      "expires": 1831860192.838437,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796846507$o3$g1$t1796846609$j33$l0$h0",
+      "value": "GS2.1.s1797300192$o1$g1$t1797300279$j44$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831406609.152223,
+      "expires": 1831860279.847504,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,11 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
-        },
-        {
-          "name": "verdian_sent_purchases",
-          "value": "[\"VRD-MXGK2SX0-23H0\"]"
+          "value": "[{\"productId\":\"VRD-PRJ-CARBON\",\"size\":\"XL\",\"quantity\":1}]"
         }
       ]
     }
