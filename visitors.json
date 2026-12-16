@@ -1,5 +1,38 @@
 [
  {
+  "visitor_id": "v_e94f963a",
+  "archetype": "window_shopper",
+  "device": "mobile",
+  "device_profile": "Pixel 5",
+  "first_seen": "2026-12-16T12:01:54.998Z",
+  "last_seen": "2026-12-16T12:02:53.317Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "263990972.1797422517"
+ },
+ {
+  "visitor_id": "v_7b71f8a3",
+  "archetype": "runner",
+  "device": "mobile",
+  "device_profile": "Pixel 5",
+  "first_seen": "2026-12-15T11:01:47.514Z",
+  "last_seen": "2026-12-16T12:02:51.000Z",
+  "visits": 2,
+  "purchases": 0,
+  "client_id": "263754873.1797332509"
+ },
+ {
+  "visitor_id": "v_2798fcb5",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "iPhone 13",
+  "first_seen": "2026-12-16T12:01:54.999Z",
+  "last_seen": "2026-12-16T12:02:01.406Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1419733763.1797422517"
+ },
+ {
   "visitor_id": "v_5a77377a",
   "archetype": "runner",
   "device": "mobile",
@@ -1923,17 +1956,6 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "1866541986.1797336113"
- },
- {
-  "visitor_id": "v_7b71f8a3",
-  "archetype": "runner",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-12-15T11:01:47.514Z",
-  "last_seen": "2026-12-15T11:02:59.708Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "263754873.1797332509"
  },
  {
   "visitor_id": "v_7ea3f771",
@@ -8776,27 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "746579505.1796958195"
- },
- {
-  "visitor_id": "v_ef1530ba",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Galaxy S9+",
-  "first_seen": "2026-12-06T13:01:50.331Z",
-  "last_seen": "2026-12-11T03:03:14.631Z",
-  "visits": 2,
-  "purchases": 0,
-  "client_id": "1468579340.1796562111"
- },
- {
-  "visitor_id": "v_70d1bdfc",
-  "archetype": "window_shopper",
-  "device": "mobile",
-  "device_profile": "iPhone 13",
-  "first_seen": "2026-12-11T03:01:19.198Z",
-  "last_seen": "2026-12-11T03:03:11.055Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1107821199.1796958157"
  }
 ]
