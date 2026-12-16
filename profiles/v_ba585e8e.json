@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.909702788.1796997758",
+      "value": "GA1.1.162945559.1797444193",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831557757.941205,
+      "expires": 1832004193.150835,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796997757$o1$g0$t1796997757$j60$l0$h0",
+      "value": "GS2.1.s1797444193$o1$g1$t1797444255$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831557758.003078,
+      "expires": 1832004255.894225,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-ECO-INDIGO\",\"size\":\"8\",\"quantity\":1}]"
         }
       ]
     }
