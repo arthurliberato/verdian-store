@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga",
-      "value": "GA1.1.764864562.1796954537",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1797408107$o1$g0$t1797408107$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831514536.598439,
+      "expires": 1831968107.234601,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796958079$o2$g1$t1796958116$j23$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.1118787006.1797408107",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831518116.28004,
+      "expires": 1831968107.235066,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-CLM-INK\",\"size\":\"6.5\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
