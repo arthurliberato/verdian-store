@@ -1,5 +1,38 @@
 [
  {
+  "visitor_id": "v_5a77377a",
+  "archetype": "runner",
+  "device": "mobile",
+  "device_profile": "Pixel 5",
+  "first_seen": "2026-12-09T16:02:15.076Z",
+  "last_seen": "2026-12-16T11:03:24.012Z",
+  "visits": 4,
+  "purchases": 1,
+  "client_id": "1264012038.1796832242"
+ },
+ {
+  "visitor_id": "v_bcff81ad",
+  "archetype": "hype",
+  "device": "mobile",
+  "device_profile": "Pixel 5",
+  "first_seen": "2026-12-13T20:01:51.730Z",
+  "last_seen": "2026-12-16T11:02:50.377Z",
+  "visits": 2,
+  "purchases": 1,
+  "client_id": "1067147378.1797192115"
+ },
+ {
+  "visitor_id": "v_fe7e23a1",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "Galaxy S9+",
+  "first_seen": "2026-12-16T11:01:51.270Z",
+  "last_seen": "2026-12-16T11:01:58.444Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1995428005.1797418914"
+ },
+ {
   "visitor_id": "v_ea21ef66",
   "archetype": "runner",
   "device": "mobile",
@@ -3487,17 +3520,6 @@
   "client_id": "984134574.1795673315"
  },
  {
-  "visitor_id": "v_5a77377a",
-  "archetype": "runner",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-12-09T16:02:15.076Z",
-  "last_seen": "2026-12-14T14:04:13.131Z",
-  "visits": 3,
-  "purchases": 1,
-  "client_id": "1264012038.1796832242"
- },
- {
   "visitor_id": "v_f186d341",
   "archetype": "bouncer",
   "device": "mobile",
@@ -4673,17 +4695,6 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "1278886891.1797192136"
- },
- {
-  "visitor_id": "v_bcff81ad",
-  "archetype": "hype",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-12-13T20:01:51.730Z",
-  "last_seen": "2026-12-13T20:02:21.559Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1067147378.1797192115"
  },
  {
   "visitor_id": "v_af4d19f1",
@@ -8787,16 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "1107821199.1796958157"
- },
- {
-  "visitor_id": "v_fd95594d",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Galaxy S9+",
-  "first_seen": "2026-12-11T03:01:19.198Z",
-  "last_seen": "2026-12-11T03:03:03.112Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "794260177.1796958177"
  }
 ]
