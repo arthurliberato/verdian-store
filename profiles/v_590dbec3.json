@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1796994104$o1$g0$t1796994104$j60$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.237281267.1797443784",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831554104.645586,
+      "expires": 1832003784.43304,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga",
-      "value": "GA1.1.862912214.1796994105",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1797443784$o1$g1$t1797443883$j31$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831554104.645906,
+      "expires": 1832003883.330863,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-BRU-ATELIER-SAND\",\"size\":\"8.5\",\"quantity\":1}]"
         }
       ]
     }
