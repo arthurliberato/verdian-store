@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1911996911.1797030104",
+      "value": "GA1.1.2111650319.1797472923",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831590104.277718,
+      "expires": 1832032923.24699,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797030104$o1$g1$t1797030143$j21$l0$h0",
+      "value": "GS2.1.s1797472923$o1$g1$t1797472980$j3$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831590143.547397,
+      "expires": 1832032980.345786,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-SNL-RAW-CANVAS\",\"size\":\"6\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
