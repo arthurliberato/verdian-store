@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga",
-      "value": "GA1.1.1366007492.1796756610",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1797476545$o1$g0$t1797476545$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831316609.581023,
+      "expires": 1832036545.391866,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797033742$o3$g1$t1797033765$j37$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.1100982236.1797476545",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831593765.304671,
+      "expires": 1832036545.39234,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-BRU-MIST\",\"size\":\"10\",\"quantity\":1},{\"productId\":\"VRD-BRU-MIST\",\"size\":\"9\",\"quantity\":1},{\"productId\":\"VRD-RAZ-TOBACCO\",\"size\":\"8.5\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
