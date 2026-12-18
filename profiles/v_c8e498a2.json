@@ -12,10 +12,10 @@
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797185010$o2$g1$t1797185183$j18$l0$h0",
+      "value": "GS2.1.s1797606110$o3$g1$t1797606263$j43$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831745183.264714,
+      "expires": 1832166263.343794,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,11 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-CAP-FOREST\",\"size\":\"One size\",\"quantity\":1},{\"productId\":\"VRD-BRU-OBSIDIAN\",\"size\":\"11\",\"quantity\":1}]"
+          "value": "[]"
+        },
+        {
+          "name": "verdian_sent_purchases",
+          "value": "[\"VRD-MXT4CTUE-3T87\"]"
         }
       ]
     }
