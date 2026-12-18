@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1213232165.1797123738",
+      "value": "GA1.1.2109939827.1797562910",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831683737.570049,
+      "expires": 1832122910.34221,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797123737$o1$g1$t1797123789$j8$l0$h0",
+      "value": "GS2.1.s1797562910$o1$g1$t1797562928$j42$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831683789.480371,
+      "expires": 1832122928.794201,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-CMP-WHITE-CLAY\",\"size\":\"6\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
