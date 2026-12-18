@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga",
-      "value": "GA1.1.1743454385.1796583719",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1797570083$o1$g0$t1797570083$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831143718.861903,
+      "expires": 1832130083.207967,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797123845$o5$g1$t1797123910$j60$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.321360110.1797570083",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831683910.364558,
+      "expires": 1832130083.208253,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-ARC-CARBON\",\"size\":\"12\",\"quantity\":1},{\"productId\":\"VRD-CIM-MOSS-RUST\",\"size\":\"9.5\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
