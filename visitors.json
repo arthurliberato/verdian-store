@@ -1,5 +1,38 @@
 [
  {
+  "visitor_id": "v_d813bff9",
+  "archetype": "runner",
+  "device": "tablet",
+  "device_profile": "iPad (gen 7)",
+  "first_seen": "2026-12-14T20:01:24.849Z",
+  "last_seen": "2026-12-18T02:14:33.933Z",
+  "visits": 2,
+  "purchases": 0,
+  "client_id": "1061653773.1797278493"
+ },
+ {
+  "visitor_id": "v_f21a1d23",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "iPhone 12",
+  "first_seen": "2026-12-18T02:13:20.257Z",
+  "last_seen": "2026-12-18T02:13:26.409Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1859764388.1797560001"
+ },
+ {
+  "visitor_id": "v_4e3cdb07",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "Galaxy S9+",
+  "first_seen": "2026-12-18T02:13:20.257Z",
+  "last_seen": "2026-12-18T02:13:26.408Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1358811557.1797560001"
+ },
+ {
   "visitor_id": "v_c021636b",
   "archetype": "heritage",
   "device": "desktop",
@@ -5918,17 +5951,6 @@
   "client_id": "1174929009.1797278487"
  },
  {
-  "visitor_id": "v_d813bff9",
-  "archetype": "runner",
-  "device": "tablet",
-  "device_profile": "iPad (gen 7)",
-  "first_seen": "2026-12-14T20:01:24.849Z",
-  "last_seen": "2026-12-14T20:03:03.674Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1061653773.1797278493"
- },
- {
   "visitor_id": "v_9a50b561",
   "archetype": "bouncer",
   "device": "mobile",
@@ -8776,27 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "1452946518.1797120196"
- },
- {
-  "visitor_id": "v_f8631523",
-  "archetype": "bouncer",
-  "device": "desktop",
-  "device_profile": "Desktop Safari",
-  "first_seen": "2026-12-13T00:01:59.752Z",
-  "last_seen": "2026-12-13T00:03:42.155Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "457907857.1797120215"
- },
- {
-  "visitor_id": "v_14387cc6",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Galaxy S9+",
-  "first_seen": "2026-12-11T03:01:19.199Z",
-  "last_seen": "2026-12-13T00:03:37.097Z",
-  "visits": 2,
-  "purchases": 0,
-  "client_id": "1522475484.1796958184"
  }
 ]
