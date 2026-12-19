@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1348902169.1797026526",
+      "value": "GA1.1.194274822.1797696117",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831586525.660254,
+      "expires": 1832256117.235066,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797217345$o2$g1$t1797217377$j28$l0$h0",
+      "value": "GS2.1.s1797696117$o1$g0$t1797696117$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831777377.757228,
+      "expires": 1832256117.269382,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-PLT-BONE\",\"size\":\"8.5\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }

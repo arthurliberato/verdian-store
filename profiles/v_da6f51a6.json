@@ -12,10 +12,10 @@
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797606110$o2$g1$t1797606214$j26$l0$h0",
+      "value": "GS2.1.s1797696109$o3$g1$t1797696275$j24$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832166214.280659,
+      "expires": 1832256275.324319,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,11 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-TEE-FOREST\",\"size\":\"L\",\"quantity\":1},{\"productId\":\"VRD-ARC-CHALK\",\"size\":\"13\",\"quantity\":2}]"
+          "value": "[]"
+        },
+        {
+          "name": "verdian_sent_purchases",
+          "value": "[\"VRD-MXULY3J7-9O26\"]"
         }
       ]
     }
