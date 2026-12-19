@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797184973$o1$g0$t1797184973$j60$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.1522262446.1797638555",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831744973.110088,
+      "expires": 1832198554.99145,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga",
-      "value": "GA1.1.275219988.1797184973",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1797638554$o1$g1$t1797638629$j51$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831744973.110807,
+      "expires": 1832198629.78595,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-CSJ-MOSS\",\"size\":\"XS\",\"quantity\":1}]"
         }
       ]
     }
