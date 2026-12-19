@@ -1,5 +1,60 @@
 [
  {
+  "visitor_id": "v_86733a9e",
+  "archetype": "heritage",
+  "device": "desktop",
+  "device_profile": "Desktop Chrome",
+  "first_seen": "2026-12-18T13:01:47.064Z",
+  "last_seen": "2026-12-19T05:04:20.092Z",
+  "visits": 2,
+  "purchases": 1,
+  "client_id": "769164979.1797598941"
+ },
+ {
+  "visitor_id": "v_775583e6",
+  "archetype": "runner",
+  "device": "tablet",
+  "device_profile": "Galaxy Tab S4",
+  "first_seen": "2026-12-18T00:02:09.313Z",
+  "last_seen": "2026-12-19T05:03:55.730Z",
+  "visits": 2,
+  "purchases": 1,
+  "client_id": "1550806988.1797552143"
+ },
+ {
+  "visitor_id": "v_939f9603",
+  "archetype": "hype",
+  "device": "mobile",
+  "device_profile": "Pixel 5",
+  "first_seen": "2026-12-19T05:01:57.062Z",
+  "last_seen": "2026-12-19T05:03:40.925Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1537169329.1797656577"
+ },
+ {
+  "visitor_id": "v_005e28fc",
+  "archetype": "window_shopper",
+  "device": "mobile",
+  "device_profile": "iPhone 12",
+  "first_seen": "2026-12-19T05:01:57.062Z",
+  "last_seen": "2026-12-19T05:02:57.126Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1502366604.1797656525"
+ },
+ {
+  "visitor_id": "v_fb1080e9",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "Pixel 5",
+  "first_seen": "2026-12-19T05:01:57.061Z",
+  "last_seen": "2026-12-19T05:02:04.915Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "987162716.1797656521"
+ },
+ {
   "visitor_id": "v_519ab843",
   "archetype": "heritage",
   "device": "desktop",
@@ -1562,17 +1617,6 @@
   "client_id": "1291432479.1796220123"
  },
  {
-  "visitor_id": "v_86733a9e",
-  "archetype": "heritage",
-  "device": "desktop",
-  "device_profile": "Desktop Chrome",
-  "first_seen": "2026-12-18T13:01:47.064Z",
-  "last_seen": "2026-12-18T13:03:59.694Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "769164979.1797598941"
- },
- {
   "visitor_id": "v_4460568f",
   "archetype": "bouncer",
   "device": "mobile",
@@ -2308,17 +2352,6 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "1141212867.1797555710"
- },
- {
-  "visitor_id": "v_775583e6",
-  "archetype": "runner",
-  "device": "tablet",
-  "device_profile": "Galaxy Tab S4",
-  "first_seen": "2026-12-18T00:02:09.313Z",
-  "last_seen": "2026-12-18T00:03:40.506Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1550806988.1797552143"
  },
  {
   "visitor_id": "v_bbb36a89",
@@ -8765,38 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "1126837273.1797206521"
- },
- {
-  "visitor_id": "v_bc58049e",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Galaxy S9+",
-  "first_seen": "2026-12-14T00:01:55.690Z",
-  "last_seen": "2026-12-14T00:02:01.713Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "730337668.1797206518"
- },
- {
-  "visitor_id": "v_c27e745a",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Galaxy S9+",
-  "first_seen": "2026-12-14T00:01:55.690Z",
-  "last_seen": "2026-12-14T00:02:00.351Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "435052550.1797206518"
- },
- {
-  "visitor_id": "v_945a481e",
-  "archetype": "hype",
-  "device": "mobile",
-  "device_profile": "iPhone 12",
-  "first_seen": "2026-12-13T23:01:46.037Z",
-  "last_seen": "2026-12-13T23:02:54.599Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1166673513.1797202908"
  }
 ]
