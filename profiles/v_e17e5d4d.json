@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1314059330.1797094895",
+      "value": "GA1.1.759129965.1797804138",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831654895.249149,
+      "expires": 1832364137.857888,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797354176$o3$g1$t1797354219$j17$l0$h0",
+      "value": "GS2.1.s1797804137$o1$g0$t1797804137$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831914219.852863,
+      "expires": 1832364137.887485,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-FSC-TRIPLE-CARBON\",\"size\":\"6.5\",\"quantity\":1},{\"productId\":\"VRD-AMU-ACID\",\"size\":\"9.5\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
