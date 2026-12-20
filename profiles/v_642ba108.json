@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1321544666.1796842924",
+      "value": "GA1.1.1499386010.1797732184",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831402923.740391,
+      "expires": 1832292183.524297,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797285763$o3$g1$t1797285876$j28$l0$h0",
+      "value": "GS2.1.s1797732183$o1$g1$t1797732196$j47$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831845876.287251,
+      "expires": 1832292196.091134,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -28,10 +28,6 @@
         {
           "name": "verdian_cart",
           "value": "[]"
-        },
-        {
-          "name": "verdian_sent_purchases",
-          "value": "[\"VRD-MXNTLTM0-IMTW\"]"
         }
       ]
     }
