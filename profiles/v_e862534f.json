@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797408107$o1$g0$t1797408107$j60$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.51789655.1797879235",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831968107.234601,
+      "expires": 1832439234.586604,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga",
-      "value": "GA1.1.1118787006.1797408107",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1797879234$o1$g1$t1797879278$j16$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831968107.235066,
+      "expires": 1832439278.547934,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-CLM-MOSS\",\"size\":\"7.5\",\"quantity\":1}]"
         }
       ]
     }
