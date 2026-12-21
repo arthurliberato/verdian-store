@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1799425439.1797397301",
+      "value": "GA1.1.1774086899.1797876123",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831957301.398717,
+      "expires": 1832436122.852293,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797397301$o1$g0$t1797397301$j60$l0$h0",
+      "value": "GS2.1.s1797876122$o1$g1$t1797876196$j47$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831957301.430871,
+      "expires": 1832436196.767162,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-PUL-EMBER\",\"size\":\"7.5\",\"quantity\":1}]"
         }
       ]
     }
