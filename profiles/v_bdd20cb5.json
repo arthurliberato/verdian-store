@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.770545511.1797382957",
+      "value": "GA1.1.463186006.1797822134",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831942957.437242,
+      "expires": 1832382134.205,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797382957$o1$g1$t1797382977$j40$l0$h0",
+      "value": "GS2.1.s1797822134$o1$g1$t1797822177$j17$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831942977.63352,
+      "expires": 1832382177.740505,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-AMU-BONE-CARBON\",\"size\":\"7\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
