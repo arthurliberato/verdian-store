@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1158192770.1797519793",
+      "value": "GA1.1.725125976.1797966104",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832079793.14255,
+      "expires": 1832526104.005485,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797519793$o1$g1$t1797519810$j43$l0$h0",
+      "value": "GS2.1.s1797966103$o1$g0$t1797966104$j59$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832079810.493239,
+      "expires": 1832526104.053007,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-TEE-WHITE\",\"size\":\"L\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
