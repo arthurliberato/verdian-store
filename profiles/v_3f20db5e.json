@@ -12,10 +12,10 @@
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797872518$o3$g1$t1797872617$j32$l0$h0",
+      "value": "GS2.1.s1797973319$o4$g1$t1797973441$j8$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832432617.804256,
+      "expires": 1832533441.465706,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,11 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-SND-STONE\",\"size\":\"11.5\",\"quantity\":1},{\"productId\":\"VRD-ARC-CARBON\",\"size\":\"10.5\",\"quantity\":1}]"
+          "value": "[]"
+        },
+        {
+          "name": "verdian_sent_purchases",
+          "value": "[\"VRD-MXZ6YQAL-XY5C\"]"
         }
       ]
     }
