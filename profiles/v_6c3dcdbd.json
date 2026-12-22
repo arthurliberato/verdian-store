@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1851011458.1797454912",
+      "value": "GA1.1.157027402.1797901366",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832014911.777757,
+      "expires": 1832461365.909586,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797454911$o1$g1$t1797454941$j30$l0$h0",
+      "value": "GS2.1.s1797901365$o1$g1$t1797901432$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832014941.637512,
+      "expires": 1832461432.959189,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-AMU-ACID\",\"size\":\"7.5\",\"quantity\":2}]"
         }
       ]
     }
