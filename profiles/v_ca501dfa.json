@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.477748895.1797339731",
+      "value": "GA1.1.1416734224.1797948140",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831899731.336871,
+      "expires": 1832508140.479534,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797476522$o2$g1$t1797476535$j47$l0$h0",
+      "value": "GS2.1.s1797948140$o1$g0$t1797948140$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832036535.541631,
+      "expires": 1832508140.508087,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-CIM-MOSS-RUST\",\"size\":\"13\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
