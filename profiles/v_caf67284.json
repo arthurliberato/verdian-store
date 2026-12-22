@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.608075982.1797486201",
+      "value": "GA1.1.774855624.1797955320",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832046200.805419,
+      "expires": 1832515319.982899,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797486200$o1$g0$t1797486200$j60$l0$h0",
+      "value": "GS2.1.s1797955319$o1$g1$t1797955471$j36$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832046200.837553,
+      "expires": 1832515471.802396,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-RAZ-CARBON\",\"size\":\"6\",\"quantity\":1}]"
         }
       ]
     }
