@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga",
-      "value": "GA1.1.1911766403.1797609715",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1798045364$o1$g0$t1798045364$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832169715.292722,
+      "expires": 1832605364.173621,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797609715$o1$g1$t1797609746$j29$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.1459812207.1798045364",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832169746.767377,
+      "expires": 1832605364.173987,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-SCK-WHITE\",\"size\":\"S\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
