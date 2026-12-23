@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1041038404.1797631316",
+      "value": "GA1.1.383588062.1798066351",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832191316.012706,
+      "expires": 1832626351.487673,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797631316$o1$g1$t1797631367$j9$l0$h0",
+      "value": "GS2.1.s1798066351$o1$g0$t1798066351$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832191367.673566,
+      "expires": 1832626351.519191,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-FSC-CREAM-GREY\",\"size\":\"6\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
