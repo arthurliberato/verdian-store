@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797541328$o1$g0$t1797541328$j60$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.369970202.1797984233",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832101328.772285,
+      "expires": 1832544233.055104,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga",
-      "value": "GA1.1.1934627192.1797541329",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1797984233$o1$g1$t1797984256$j37$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832101328.772741,
+      "expires": 1832544256.019568,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-ECO-LICHEN\",\"size\":\"12\",\"quantity\":1}]"
         }
       ]
     }
