@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1019912500.1797620653",
+      "value": "GA1.1.1731851262.1798056144",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832180653.171362,
+      "expires": 1832616143.525336,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797620653$o1$g0$t1797620653$j60$l0$h0",
+      "value": "GS2.1.s1798056143$o1$g1$t1798056183$j20$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832180653.201069,
+      "expires": 1832616183.250806,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-KIT-NATURAL\",\"size\":\"One size\",\"quantity\":1}]"
         }
       ]
     }
