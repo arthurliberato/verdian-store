@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1973752753.1797436928",
+      "value": "GA1.1.979783952.1798066920",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831996927.986132,
+      "expires": 1832626919.714872,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797631372$o2$g1$t1797631426$j6$l0$h0",
+      "value": "GS2.1.s1798066919$o1$g1$t1798066946$j33$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832191426.527474,
+      "expires": 1832626946.683458,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-TRP-CARBON\",\"size\":\"XXL\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
