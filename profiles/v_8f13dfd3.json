@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga",
-      "value": "GA1.1.971000517.1797138103",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1798052704$o1$g0$t1798052704$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1831698103.262175,
+      "expires": 1832612704.735877,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797616986$o4$g1$t1797617067$j48$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.306366838.1798052705",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832177067.789101,
+      "expires": 1832612704.736282,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-AMU-BONE-CARBON\",\"size\":\"13\",\"quantity\":1},{\"productId\":\"VRD-PUL-GLACIER\",\"size\":\"9\",\"quantity\":1},{\"productId\":\"VRD-MCP-OLIVE\",\"size\":\"S\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
