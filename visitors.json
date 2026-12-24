@@ -1,5 +1,38 @@
 [
  {
+  "visitor_id": "v_0027c90f",
+  "archetype": "runner",
+  "device": "mobile",
+  "device_profile": "iPhone 13",
+  "first_seen": "2026-12-18T21:01:35.656Z",
+  "last_seen": "2026-12-24T19:02:40.666Z",
+  "visits": 5,
+  "purchases": 2,
+  "client_id": "1709238735.1797627696"
+ },
+ {
+  "visitor_id": "v_d3e0373d",
+  "archetype": "window_shopper",
+  "device": "desktop",
+  "device_profile": "Desktop Chrome",
+  "first_seen": "2026-12-24T19:01:29.131Z",
+  "last_seen": "2026-12-24T19:02:04.485Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1195394599.1798138891"
+ },
+ {
+  "visitor_id": "v_9316ba61",
+  "archetype": "hype",
+  "device": "desktop",
+  "device_profile": "Desktop Chrome",
+  "first_seen": "2026-12-24T19:01:29.131Z",
+  "last_seen": "2026-12-24T19:01:57.887Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1590804082.1798138890"
+ },
+ {
   "visitor_id": "v_1ff189c7",
   "archetype": "heritage",
   "device": "desktop",
@@ -7238,17 +7271,6 @@
   "client_id": "915273038.1797786088"
  },
  {
-  "visitor_id": "v_0027c90f",
-  "archetype": "runner",
-  "device": "mobile",
-  "device_profile": "iPhone 13",
-  "first_seen": "2026-12-18T21:01:35.656Z",
-  "last_seen": "2026-12-20T16:02:56.825Z",
-  "visits": 4,
-  "purchases": 1,
-  "client_id": "1709238735.1797627696"
- },
- {
   "visitor_id": "v_871033ef",
   "archetype": "hype",
   "device": "mobile",
@@ -8776,27 +8798,5 @@
   "visits": 3,
   "purchases": 1,
   "client_id": "1174929009.1797278487"
- },
- {
-  "visitor_id": "v_ac0a9e0d",
-  "archetype": "window_shopper",
-  "device": "mobile",
-  "device_profile": "iPhone 12",
-  "first_seen": "2026-12-19T16:01:48.138Z",
-  "last_seen": "2026-12-19T16:03:33.827Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "561694797.1797696179"
- },
- {
-  "visitor_id": "v_10d68cd8",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-12-19T16:01:48.138Z",
-  "last_seen": "2026-12-19T16:03:25.045Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "501402451.1797696199"
  }
 ]
