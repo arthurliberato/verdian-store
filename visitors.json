@@ -1,5 +1,38 @@
 [
  {
+  "visitor_id": "v_39300fa0",
+  "archetype": "heritage",
+  "device": "tablet",
+  "device_profile": "Galaxy Tab S4",
+  "first_seen": "2026-12-24T12:01:56.061Z",
+  "last_seen": "2026-12-24T12:04:24.984Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1882344077.1798113717"
+ },
+ {
+  "visitor_id": "v_2cdc8db9",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "Pixel 5",
+  "first_seen": "2026-12-24T12:01:56.061Z",
+  "last_seen": "2026-12-24T12:02:02.737Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "757636878.1798113717"
+ },
+ {
+  "visitor_id": "v_2c00c6d8",
+  "archetype": "bouncer",
+  "device": "desktop",
+  "device_profile": "Desktop Safari",
+  "first_seen": "2026-12-22T15:01:49.933Z",
+  "last_seen": "2026-12-24T12:02:00.133Z",
+  "visits": 2,
+  "purchases": 0,
+  "client_id": "1268089795.1797951718"
+ },
+ {
   "visitor_id": "v_28323431",
   "archetype": "bouncer",
   "device": "mobile",
@@ -3485,17 +3518,6 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "1972503178.1797951723"
- },
- {
-  "visitor_id": "v_2c00c6d8",
-  "archetype": "bouncer",
-  "device": "desktop",
-  "device_profile": "Desktop Safari",
-  "first_seen": "2026-12-22T15:01:49.933Z",
-  "last_seen": "2026-12-22T15:02:02.624Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1268089795.1797951718"
  },
  {
   "visitor_id": "v_6431b486",
@@ -8776,27 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "1502366604.1797656525"
- },
- {
-  "visitor_id": "v_fb1080e9",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-12-19T05:01:57.061Z",
-  "last_seen": "2026-12-19T05:02:04.915Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "987162716.1797656521"
- },
- {
-  "visitor_id": "v_ebb457d1",
-  "archetype": "bouncer",
-  "device": "desktop",
-  "device_profile": "Desktop Safari",
-  "first_seen": "2026-12-19T04:01:58.075Z",
-  "last_seen": "2026-12-19T04:03:31.531Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1783306892.1797653009"
  }
 ]
