@@ -1,5 +1,71 @@
 [
  {
+  "visitor_id": "v_519ab843",
+  "archetype": "heritage",
+  "device": "desktop",
+  "device_profile": "Desktop Chrome",
+  "first_seen": "2026-12-10T14:02:11.586Z",
+  "last_seen": "2026-12-25T19:49:37.675Z",
+  "visits": 8,
+  "purchases": 3,
+  "client_id": "944858233.1796911334"
+ },
+ {
+  "visitor_id": "v_9fd9b353",
+  "archetype": "runner",
+  "device": "desktop",
+  "device_profile": "Desktop Chrome",
+  "first_seen": "2026-12-23T09:01:27.883Z",
+  "last_seen": "2026-12-25T19:47:58.842Z",
+  "visits": 3,
+  "purchases": 1,
+  "client_id": "19998726.1798016489"
+ },
+ {
+  "visitor_id": "v_87321915",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "Pixel 5",
+  "first_seen": "2026-12-25T19:46:45.314Z",
+  "last_seen": "2026-12-25T19:47:20.734Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "94054610.1798228035"
+ },
+ {
+  "visitor_id": "v_a21351f9",
+  "archetype": "bouncer",
+  "device": "tablet",
+  "device_profile": "iPad (gen 7)",
+  "first_seen": "2026-12-25T19:46:45.313Z",
+  "last_seen": "2026-12-25T19:47:13.932Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "109690016.1798228027"
+ },
+ {
+  "visitor_id": "v_9652c5db",
+  "archetype": "hype",
+  "device": "mobile",
+  "device_profile": "Pixel 5",
+  "first_seen": "2026-12-21T15:02:07.717Z",
+  "last_seen": "2026-12-25T19:47:07.059Z",
+  "visits": 2,
+  "purchases": 1,
+  "client_id": "584416745.1797865348"
+ },
+ {
+  "visitor_id": "v_a7487e68",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "Galaxy S9+",
+  "first_seen": "2026-12-25T19:46:45.313Z",
+  "last_seen": "2026-12-25T19:46:50.585Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "2059722100.1798228006"
+ },
+ {
   "visitor_id": "v_bbceb1dd",
   "archetype": "heritage",
   "device": "desktop",
@@ -2277,17 +2343,6 @@
   "client_id": "1818465167.1798128131"
  },
  {
-  "visitor_id": "v_519ab843",
-  "archetype": "heritage",
-  "device": "desktop",
-  "device_profile": "Desktop Chrome",
-  "first_seen": "2026-12-10T14:02:11.586Z",
-  "last_seen": "2026-12-24T15:04:06.307Z",
-  "visits": 7,
-  "purchases": 3,
-  "client_id": "944858233.1796911334"
- },
- {
   "visitor_id": "v_bdc0c528",
   "archetype": "heritage",
   "device": "tablet",
@@ -2649,17 +2704,6 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "1716441461.1798092104"
- },
- {
-  "visitor_id": "v_9fd9b353",
-  "archetype": "runner",
-  "device": "desktop",
-  "device_profile": "Desktop Chrome",
-  "first_seen": "2026-12-23T09:01:27.883Z",
-  "last_seen": "2026-12-24T05:03:32.446Z",
-  "visits": 2,
-  "purchases": 1,
-  "client_id": "19998726.1798016489"
  },
  {
   "visitor_id": "v_84e28c0f",
@@ -7414,17 +7458,6 @@
   "client_id": "797145027.1797454959"
  },
  {
-  "visitor_id": "v_9652c5db",
-  "archetype": "hype",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-12-21T15:02:07.717Z",
-  "last_seen": "2026-12-21T15:03:31.675Z",
-  "visits": 1,
-  "purchases": 1,
-  "client_id": "584416745.1797865348"
- },
- {
   "visitor_id": "v_aca9bd23",
   "archetype": "hype",
   "device": "mobile",
@@ -8765,38 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "706052104.1797789759"
- },
- {
-  "visitor_id": "v_d896dd74",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "iPhone 13",
-  "first_seen": "2026-12-20T18:01:50.978Z",
-  "last_seen": "2026-12-20T18:02:37.158Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1099229687.1797789751"
- },
- {
-  "visitor_id": "v_181b9b23",
-  "archetype": "window_shopper",
-  "device": "mobile",
-  "device_profile": "iPhone 12",
-  "first_seen": "2026-12-20T02:01:52.859Z",
-  "last_seen": "2026-12-20T18:02:28.614Z",
-  "visits": 2,
-  "purchases": 0,
-  "client_id": "1088054003.1797732170"
- },
- {
-  "visitor_id": "v_43fe26bf",
-  "archetype": "hype",
-  "device": "tablet",
-  "device_profile": "iPad (gen 7)",
-  "first_seen": "2026-12-20T18:01:50.977Z",
-  "last_seen": "2026-12-20T18:02:11.971Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "893314423.1797789713"
  }
 ]
