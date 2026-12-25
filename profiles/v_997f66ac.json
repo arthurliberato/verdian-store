@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1822557696.1797728035",
+      "value": "GA1.1.477420115.1798164123",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832288035.407704,
+      "expires": 1832724122.977119,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797728035$o1$g0$t1797728035$j60$l0$h0",
+      "value": "GS2.1.s1798164122$o1$g1$t1798164149$j33$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832288035.45754,
+      "expires": 1832724149.17069,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-ARC-CHALK-FOREST\",\"size\":\"9.5\",\"quantity\":1}]"
         }
       ]
     }

@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1970692617.1797724985",
+      "value": "GA1.1.1127173346.1798164122",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832284985.031274,
+      "expires": 1832724122.016032,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797724985$o1$g0$t1797724985$j60$l0$h0",
+      "value": "GS2.1.s1798164122$o1$g1$t1798164223$j30$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832284985.056021,
+      "expires": 1832724223.217232,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-ITT-CARBON\",\"size\":\"XL\",\"quantity\":1}]"
         }
       ]
     }
