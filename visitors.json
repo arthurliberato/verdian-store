@@ -1,5 +1,38 @@
 [
  {
+  "visitor_id": "v_fd4bf62e",
+  "archetype": "runner",
+  "device": "mobile",
+  "device_profile": "Galaxy S9+",
+  "first_seen": "2026-12-25T11:01:53.990Z",
+  "last_seen": "2026-12-25T11:02:46.025Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "307230998.1798196515"
+ },
+ {
+  "visitor_id": "v_5457a023",
+  "archetype": "window_shopper",
+  "device": "tablet",
+  "device_profile": "Galaxy Tab S4",
+  "first_seen": "2026-12-25T11:01:53.990Z",
+  "last_seen": "2026-12-25T11:02:39.610Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1175549430.1798196516"
+ },
+ {
+  "visitor_id": "v_28323431",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "iPhone 12",
+  "first_seen": "2026-12-24T11:25:16.755Z",
+  "last_seen": "2026-12-25T11:02:01.057Z",
+  "visits": 2,
+  "purchases": 0,
+  "client_id": "1341401356.1798111519"
+ },
+ {
   "visitor_id": "v_beac44fb",
   "archetype": "heritage",
   "device": "mobile",
@@ -1879,17 +1912,6 @@
   "visits": 2,
   "purchases": 0,
   "client_id": "1268089795.1797951718"
- },
- {
-  "visitor_id": "v_28323431",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "iPhone 12",
-  "first_seen": "2026-12-24T11:25:16.755Z",
-  "last_seen": "2026-12-24T11:25:25.952Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1341401356.1798111519"
  },
  {
   "visitor_id": "v_e9a0b122",
@@ -8776,27 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "690773223.1797735744"
- },
- {
-  "visitor_id": "v_6a77cd18",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "iPhone 13",
-  "first_seen": "2026-12-20T03:01:30.487Z",
-  "last_seen": "2026-12-20T03:02:46.677Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1632070362.1797735761"
- },
- {
-  "visitor_id": "v_6f7d4403",
-  "archetype": "window_shopper",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-12-18T21:09:41.293Z",
-  "last_seen": "2026-12-20T03:02:26.530Z",
-  "visits": 2,
-  "purchases": 0,
-  "client_id": "1246964739.1797628184"
  }
 ]
