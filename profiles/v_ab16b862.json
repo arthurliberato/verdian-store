@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.797145027.1797454959",
+      "value": "GA1.1.947148949.1798308506",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832014958.90712,
+      "expires": 1832868505.764325,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797865338$o3$g1$t1797865393$j5$l0$h0",
+      "value": "GS2.1.s1798308505$o1$g1$t1798308572$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832425393.78324,
+      "expires": 1832868572.082817,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-ECO-CLAY\",\"size\":\"11.5\",\"quantity\":1}]"
         }
       ]
     }
