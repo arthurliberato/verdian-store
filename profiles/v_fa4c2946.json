@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797814990$o1$g0$t1797814990$j60$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.865065946.1798254163",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832374990.998029,
+      "expires": 1832814163.481708,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga",
-      "value": "GA1.1.2057245049.1797814991",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1798254163$o1$g1$t1798254189$j34$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832374990.999474,
+      "expires": 1832814189.139558,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-PRT-GLACIER\",\"size\":\"XXL\",\"quantity\":1}]"
         }
       ]
     }
