@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga",
-      "value": "GA1.1.645824821.1797710529",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1798257739$o1$g0$t1798257739$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832270529.420621,
+      "expires": 1832817739.678154,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797814907$o3$g1$t1797815014$j20$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.1006154505.1798257740",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832375014.523673,
+      "expires": 1832817739.678456,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-PRJ-VOLT\",\"size\":\"XS\",\"quantity\":2}]"
+          "value": "[]"
         }
       ]
     }
