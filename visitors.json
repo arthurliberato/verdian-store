@@ -1,5 +1,71 @@
 [
  {
+  "visitor_id": "v_2c6e3f41",
+  "archetype": "heritage",
+  "device": "tablet",
+  "device_profile": "iPad (gen 7)",
+  "first_seen": "2026-11-19T13:01:26.250Z",
+  "last_seen": "2026-12-26T14:03:47.212Z",
+  "visits": 17,
+  "purchases": 10,
+  "client_id": "385883779.1795093290"
+ },
+ {
+  "visitor_id": "v_98da6f26",
+  "archetype": "window_shopper",
+  "device": "desktop",
+  "device_profile": "Desktop Safari",
+  "first_seen": "2026-12-26T14:01:53.935Z",
+  "last_seen": "2026-12-26T14:02:51.780Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1244585314.1798293715"
+ },
+ {
+  "visitor_id": "v_367f3324",
+  "archetype": "hype",
+  "device": "desktop",
+  "device_profile": "Desktop Chrome",
+  "first_seen": "2026-12-20T21:02:02.057Z",
+  "last_seen": "2026-12-26T14:02:40.921Z",
+  "visits": 3,
+  "purchases": 0,
+  "client_id": "936736379.1797800527"
+ },
+ {
+  "visitor_id": "v_e9771671",
+  "archetype": "hype",
+  "device": "mobile",
+  "device_profile": "iPhone 13",
+  "first_seen": "2026-12-25T03:01:26.452Z",
+  "last_seen": "2026-12-26T14:02:19.007Z",
+  "visits": 2,
+  "purchases": 0,
+  "client_id": "1282252687.1798167763"
+ },
+ {
+  "visitor_id": "v_360aafcf",
+  "archetype": "bouncer",
+  "device": "desktop",
+  "device_profile": "Desktop Chrome",
+  "first_seen": "2026-12-26T14:01:53.935Z",
+  "last_seen": "2026-12-26T14:02:02.006Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1223678196.1798293719"
+ },
+ {
+  "visitor_id": "v_2918a0f1",
+  "archetype": "bouncer",
+  "device": "desktop",
+  "device_profile": "Desktop Safari",
+  "first_seen": "2026-12-26T14:01:53.934Z",
+  "last_seen": "2026-12-26T14:01:58.853Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "852795276.1798293715"
+ },
+ {
   "visitor_id": "v_de1862bb",
   "archetype": "window_shopper",
   "device": "mobile",
@@ -1122,17 +1188,6 @@
   "client_id": "1193502071.1798236118"
  },
  {
-  "visitor_id": "v_2c6e3f41",
-  "archetype": "heritage",
-  "device": "tablet",
-  "device_profile": "iPad (gen 7)",
-  "first_seen": "2026-11-19T13:01:26.250Z",
-  "last_seen": "2026-12-25T21:05:38.176Z",
-  "visits": 16,
-  "purchases": 9,
-  "client_id": "385883779.1795093290"
- },
- {
   "visitor_id": "v_997c884c",
   "archetype": "window_shopper",
   "device": "mobile",
@@ -2242,17 +2297,6 @@
   "visits": 2,
   "purchases": 0,
   "client_id": "1171408188.1797908785"
- },
- {
-  "visitor_id": "v_e9771671",
-  "archetype": "hype",
-  "device": "mobile",
-  "device_profile": "iPhone 13",
-  "first_seen": "2026-12-25T03:01:26.452Z",
-  "last_seen": "2026-12-25T03:03:29.065Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1282252687.1798167763"
  },
  {
   "visitor_id": "v_9dcb3bc9",
@@ -4849,17 +4893,6 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "306366838.1798052705"
- },
- {
-  "visitor_id": "v_367f3324",
-  "archetype": "hype",
-  "device": "desktop",
-  "device_profile": "Desktop Chrome",
-  "first_seen": "2026-12-20T21:02:02.057Z",
-  "last_seen": "2026-12-23T19:05:04.293Z",
-  "visits": 2,
-  "purchases": 0,
-  "client_id": "936736379.1797800527"
  },
  {
   "visitor_id": "v_57a9998f",
@@ -8765,38 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "719600063.1797825717"
- },
- {
-  "visitor_id": "v_098873ca",
-  "archetype": "runner",
-  "device": "desktop",
-  "device_profile": "Desktop Chrome",
-  "first_seen": "2026-12-16T21:01:49.935Z",
-  "last_seen": "2026-12-21T04:02:57.415Z",
-  "visits": 4,
-  "purchases": 0,
-  "client_id": "1339254214.1797454919"
- },
- {
-  "visitor_id": "v_3dfae5d3",
-  "archetype": "hype",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-12-21T04:01:49.794Z",
-  "last_seen": "2026-12-21T04:02:42.742Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "591388992.1797825730"
- },
- {
-  "visitor_id": "v_fa8dae9c",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "Pixel 5",
-  "first_seen": "2026-12-21T04:01:49.793Z",
-  "last_seen": "2026-12-21T04:02:09.314Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "837016637.1797825724"
  }
 ]

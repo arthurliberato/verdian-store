@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1339254214.1797454919",
+      "value": "GA1.1.852795276.1798293715",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832014918.985593,
+      "expires": 1832853715.328528,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797825710$o4$g1$t1797825761$j9$l0$h0",
+      "value": "GS2.1.s1798293715$o1$g0$t1798293715$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832385761.418497,
+      "expires": 1832853715.370537,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-PUL-GLACIER\",\"size\":\"6.5\",\"quantity\":1},{\"productId\":\"VRD-ITT-NAVY\",\"size\":\"XL\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
