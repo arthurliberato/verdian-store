@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.883598004.1797555767",
+      "value": "GA1.1.311227297.1798336915",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832115767.002244,
+      "expires": 1832896915.51205,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797897781$o2$g1$t1797897810$j31$l0$h0",
+      "value": "GS2.1.s1798336915$o1$g0$t1798336915$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832457810.701002,
+      "expires": 1832896915.556537,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-PLT-WHITE-SILVER\",\"size\":\"8\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
