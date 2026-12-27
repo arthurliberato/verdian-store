@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797955320$o1$g0$t1797955320$j60$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.858940107.1798398117",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832515320.895768,
+      "expires": 1832958117.338594,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga",
-      "value": "GA1.1.1003270596.1797955321",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1798398117$o1$g1$t1798398162$j15$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832515320.896337,
+      "expires": 1832958162.460344,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-IMP-CHALK\",\"size\":\"10.5\",\"quantity\":2}]"
         }
       ]
     }
