@@ -1,5 +1,38 @@
 [
  {
+  "visitor_id": "v_83bb478c",
+  "archetype": "heritage",
+  "device": "desktop",
+  "device_profile": "Desktop Edge",
+  "first_seen": "2026-12-22T16:41:48.010Z",
+  "last_seen": "2026-12-27T11:02:35.387Z",
+  "visits": 2,
+  "purchases": 0,
+  "client_id": "99606494.1797957716"
+ },
+ {
+  "visitor_id": "v_19d8bf5b",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "iPhone 13",
+  "first_seen": "2026-12-27T11:01:29.735Z",
+  "last_seen": "2026-12-27T11:01:37.237Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "1504089670.1798369291"
+ },
+ {
+  "visitor_id": "v_fb5857c0",
+  "archetype": "bouncer",
+  "device": "mobile",
+  "device_profile": "iPhone 13",
+  "first_seen": "2026-12-27T11:01:29.735Z",
+  "last_seen": "2026-12-27T11:01:32.433Z",
+  "visits": 1,
+  "purchases": 0,
+  "client_id": "657513159.1798369291"
+ },
+ {
   "visitor_id": "v_67da4200",
   "archetype": "bouncer",
   "device": "tablet",
@@ -8118,17 +8151,6 @@
   "client_id": "1093545389.1797865342"
  },
  {
-  "visitor_id": "v_83bb478c",
-  "archetype": "heritage",
-  "device": "desktop",
-  "device_profile": "Desktop Edge",
-  "first_seen": "2026-12-22T16:41:48.010Z",
-  "last_seen": "2026-12-22T16:43:27.071Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "99606494.1797957716"
- },
- {
   "visitor_id": "v_59ca4f3a",
   "archetype": "hype",
   "device": "mobile",
@@ -8776,27 +8798,5 @@
   "visits": 1,
   "purchases": 0,
   "client_id": "2083183530.1797908785"
- },
- {
-  "visitor_id": "v_f7ee8e5f",
-  "archetype": "bouncer",
-  "device": "mobile",
-  "device_profile": "iPhone 12",
-  "first_seen": "2026-12-22T03:06:23.497Z",
-  "last_seen": "2026-12-22T03:06:26.721Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "581336886.1797908785"
- },
- {
-  "visitor_id": "v_970a1851",
-  "archetype": "runner",
-  "device": "desktop",
-  "device_profile": "Desktop Safari",
-  "first_seen": "2026-12-22T02:01:41.075Z",
-  "last_seen": "2026-12-22T02:05:07.153Z",
-  "visits": 1,
-  "purchases": 0,
-  "client_id": "1529729893.1797905013"
  }
 ]
