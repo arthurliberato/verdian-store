@@ -12,10 +12,10 @@
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798124528$o1$g1$t1798124542$j46$l0$h0",
+      "value": "GS2.1.s1798498895$o2$g1$t1798498963$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832684542.258157,
+      "expires": 1833058963.781151,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -28,6 +28,10 @@
         {
           "name": "verdian_cart",
           "value": "[]"
+        },
+        {
+          "name": "verdian_sent_purchases",
+          "value": "[\"VRD-MY7VUHWT-CQ7R\"]"
         }
       ]
     }

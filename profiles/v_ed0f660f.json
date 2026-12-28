@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga",
-      "value": "GA1.1.1616054656.1797987828",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1798498934$o1$g0$t1798498934$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832547827.828697,
+      "expires": 1833058934.762511,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798046033$o2$g1$t1798046072$j21$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.479446790.1798498935",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832606072.328121,
+      "expires": 1833058934.762771,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-PUL-FOG\",\"size\":\"13\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
