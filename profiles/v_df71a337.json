@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.901129873.1797994888",
+      "value": "GA1.1.153464191.1798462922",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832554887.760793,
+      "expires": 1833022921.664175,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797994887$o1$g1$t1797994922$j25$l0$h0",
+      "value": "GS2.1.s1798462921$o1$g1$t1798463015$j29$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832554922.092454,
+      "expires": 1833023015.154904,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-RAZ-TOBACCO\",\"size\":\"10\",\"quantity\":1}]"
         }
       ]
     }

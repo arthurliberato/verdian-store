@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1336029479.1797994931",
+      "value": "GA1.1.934917297.1798462923",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832554931.273934,
+      "expires": 1833022922.566101,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797994931$o1$g0$t1797994931$j60$l0$h0",
+      "value": "GS2.1.s1798462922$o1$g1$t1798463001$j52$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832554931.300648,
+      "expires": 1833023001.482646,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-HZM-SLATE\",\"size\":\"XXL\",\"quantity\":1}]"
         }
       ]
     }
