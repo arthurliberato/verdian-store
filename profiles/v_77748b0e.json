@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1704873800.1797984136",
+      "value": "GA1.1.49900285.1798423350",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832544135.873548,
+      "expires": 1832983350.131127,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1797984135$o1$g1$t1797984184$j11$l0$h0",
+      "value": "GS2.1.s1798423350$o1$g1$t1798423416$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832544184.258137,
+      "expires": 1832983416.481987,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-VNT-CARBON\",\"size\":\"6\",\"quantity\":1}]"
         }
       ]
     }
