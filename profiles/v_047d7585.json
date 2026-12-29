@@ -12,10 +12,10 @@
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798160562$o2$g1$t1798160601$j21$l0$h0",
+      "value": "GS2.1.s1798545712$o3$g1$t1798545760$j12$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832720601.468128,
+      "expires": 1833105760.095977,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,11 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-TSH-FOREST\",\"size\":\"XL\",\"quantity\":1}]"
+          "value": "[]"
+        },
+        {
+          "name": "verdian_sent_purchases",
+          "value": "[\"VRD-MY8NPI6F-KPYN\"]"
         }
       ]
     }
