@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.715427825.1797901310",
+      "value": "GA1.1.1763892351.1798513373",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832461309.926444,
+      "expires": 1833073372.67501,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798070611$o2$g1$t1798070644$j27$l0$h0",
+      "value": "GS2.1.s1798513372$o1$g0$t1798513372$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832630644.30723,
+      "expires": 1833073372.721615,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-PKT-BONE\",\"size\":\"S\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
