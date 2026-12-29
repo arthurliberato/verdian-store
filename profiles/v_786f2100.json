@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1268089795.1797951718",
+      "value": "GA1.1.1780821138.1798560212",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832511717.575895,
+      "expires": 1833120211.593946,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798113717$o2$g0$t1798113717$j60$l0$h0",
+      "value": "GS2.1.s1798560211$o1$g1$t1798560280$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832673717.963384,
+      "expires": 1833120280.606893,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-SND-SAND\",\"size\":\"6.5\",\"quantity\":1}]"
         }
       ]
     }
