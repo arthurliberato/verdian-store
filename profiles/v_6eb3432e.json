@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.920887722.1798214557",
+      "value": "GA1.1.128058782.1798664503",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832774556.787144,
+      "expires": 1833224502.957885,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798214556$o1$g1$t1798214690$j60$l0$h0",
+      "value": "GS2.1.s1798664502$o1$g1$t1798664623$j5$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832774690.472499,
+      "expires": 1833224623.838119,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-SND-STONE\",\"size\":\"11\",\"quantity\":1}]"
         }
       ]
     }

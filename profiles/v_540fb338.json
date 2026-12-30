@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1970481408.1798034515",
+      "value": "GA1.1.1914709681.1798664558",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832594515.355184,
+      "expires": 1833224558.441896,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798214511$o3$g1$t1798214545$j26$l0$h0",
+      "value": "GS2.1.s1798664558$o1$g0$t1798664558$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832774545.81833,
+      "expires": 1833224558.470802,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-AMU-BONE-CARBON\",\"size\":\"10.5\",\"quantity\":1},{\"productId\":\"VRD-SND-SAND\",\"size\":\"7\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
