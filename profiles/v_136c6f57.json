@@ -12,10 +12,10 @@
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798207315$o2$g1$t1798207340$j35$l0$h0",
+      "value": "GS2.1.s1798588915$o3$g1$t1798588962$j13$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832767340.775163,
+      "expires": 1833148962.099332,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,11 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-SNL-OXBLOOD\",\"size\":\"8\",\"quantity\":1}]"
+          "value": "[]"
+        },
+        {
+          "name": "verdian_sent_purchases",
+          "value": "[\"VRD-MY9DFH24-W2LJ\"]"
         }
       ]
     }

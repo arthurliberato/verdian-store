@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1590804082.1798138890",
+      "value": "GA1.1.1623183570.1798588901",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832698889.981144,
+      "expires": 1833148900.985502,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798138889$o1$g1$t1798138917$j32$l0$h0",
+      "value": "GS2.1.s1798588900$o1$g1$t1798588968$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832698917.865888,
+      "expires": 1833148968.329263,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-CMP-LIME\",\"size\":\"8\",\"quantity\":1}]"
         }
       ]
     }
