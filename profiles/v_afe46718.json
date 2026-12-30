@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1436857719.1798171309",
+      "value": "GA1.1.312804447.1798646556",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832731309.099113,
+      "expires": 1833206555.737241,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798171309$o1$g1$t1798171344$j25$l0$h0",
+      "value": "GS2.1.s1798646555$o1$g0$t1798646555$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832731344.680655,
+      "expires": 1833206555.770781,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-PLT-WHITE-FOREST\",\"size\":\"6\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
