@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga",
-      "value": "GA1.1.1709238735.1797627696",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1798707691$o1$g0$t1798707691$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832187696.502626,
+      "expires": 1833267691.68093,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798250548$o6$g1$t1798250628$j52$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.1629728194.1798707692",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832810628.669029,
+      "expires": 1833267691.681252,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,11 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-PUL-EMBER\",\"size\":\"6.5\",\"quantity\":1}]"
-        },
-        {
-          "name": "verdian_sent_purchases",
-          "value": "[\"VRD-MXTNOIXC-X9YK\",\"VRD-MY1XI9ZQ-OIA8\"]"
+          "value": "[]"
         }
       ]
     }
