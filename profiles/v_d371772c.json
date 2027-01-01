@@ -1,21 +1,21 @@
 {
   "cookies": [
     {
-      "name": "_ga",
-      "value": "GA1.1.252352086.1798210929",
+      "name": "_ga_5JNZXNTD6R",
+      "value": "GS2.1.s1798840922$o1$g0$t1798840922$j60$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832770928.665512,
+      "expires": 1833400922.509925,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798383712$o2$g1$t1798383742$j30$l0$h0",
+      "name": "_ga",
+      "value": "GA1.1.2023817321.1798840923",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832943742.906052,
+      "expires": 1833400922.510379,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-HOD-HEATHER-GREY\",\"size\":\"M\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
