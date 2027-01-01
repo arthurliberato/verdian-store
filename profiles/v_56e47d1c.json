@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.890039360.1798149718",
+      "value": "GA1.1.1083342143.1798833732",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832709717.663224,
+      "expires": 1833393732.023348,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798376521$o2$g1$t1798376565$j16$l0$h0",
+      "value": "GS2.1.s1798833732$o1$g1$t1798833755$j37$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832936565.922805,
+      "expires": 1833393755.076659,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-CMP-NAVY\",\"size\":\"7.5\",\"quantity\":1}]"
+          "value": "[]"
         }
       ]
     }
