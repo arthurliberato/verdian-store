@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.284716282.1798419653",
+      "value": "GA1.1.618156244.1798898523",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832979652.922536,
+      "expires": 1833458523.021549,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798419652$o1$g0$t1798419652$j60$l0$h0",
+      "value": "GS2.1.s1798898523$o1$g1$t1798898558$j25$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832979652.951911,
+      "expires": 1833458558.87481,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,7 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[]"
+          "value": "[{\"productId\":\"VRD-SNL-ASH\",\"size\":\"11\",\"quantity\":1}]"
         }
       ]
     }
