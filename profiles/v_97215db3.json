@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.1.1731851262.1798056144",
+      "value": "GA1.1.1971098579.1798848125",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832616143.525336,
+      "expires": 1833408125.073012,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_5JNZXNTD6R",
-      "value": "GS2.1.s1798394520$o3$g1$t1798394541$j39$l0$h0",
+      "value": "GS2.1.s1798848125$o1$g1$t1798848167$j18$l0$h0",
       "domain": ".verdian-store.vercel.app",
       "path": "/",
-      "expires": 1832954541.886308,
+      "expires": 1833408167.10422,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -27,11 +27,7 @@
       "localStorage": [
         {
           "name": "verdian_cart",
-          "value": "[{\"productId\":\"VRD-SGT-BONE\",\"size\":\"XL\",\"quantity\":1}]"
-        },
-        {
-          "name": "verdian_sent_purchases",
-          "value": "[\"VRD-MY50ZCV6-Y6HC\"]"
+          "value": "[]"
         }
       ]
     }
